@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Time Zone Converter</string>
+
+    <string name="btn_timezone">Button</string>
+    <string name="btn_date">Date</string>
+    <string name="btn_save">Save</string>
+
+    <string name="label_date">Date</string>
+    <string name="desc_add">Add time zones</string>
+
+    <string name="title_choose_timezone">Choose Time Zone</string>
+    <string name="title_select_timezones">Select Time Zones</string>
+</resources>
